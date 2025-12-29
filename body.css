@@ -1,0 +1,14 @@
+body{
+    background-color: pink;
+    text-align: center
+}
+p{
+    color: red;
+    font-size: large;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: yellow
+    
+}

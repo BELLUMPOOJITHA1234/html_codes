@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>University Webpage</title>
+    <style>
+        /* Root font size */
+        html {
+            font-size: 16px;
+        }
+
+        /* Header */
+        header {
+            background-color: #004080; /* HEX */
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: rgb(220,220,220); /* RGB */
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: rgb(50,50,50);
+            font-size: 1rem; /* rem */
+        }
+
+        /* Main Container */
+        main {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        /* Section (Main Content) */
+        section {
+            background-color: rgba(0,128,0,0.1); /* RGBA */
+            padding: 20px; /* padding */
+            border: 3px solid #2c3e50; /* border */
+            width: 65%;
+            margin: 5px; /* margin */
+        }
+
+        section h2 {
+            font-size: 2em; /* em */
+            color: #2c3e50;
+        }
+
+        section p {
+            font-size: 1.2rem;
+            color: rgb(60,60,60);
+        }
+
+        /* Box model example */
+        .box {
+            width: 200px;
+            padding: 15px;
+            border: 3px solid black;
+            margin: 20px auto;
+            text-align: center;
+            background-color: rgba(255,0,0,0.3);
+        }
+
+        /* Lists */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        /* Sidebar */
+        aside {
+            width: 30%;
+            background-color: #f0f0f0;
+            padding: 15px;
+            border: 2px solid #aaa;
+        }
+
+        /* Figure */
+        figure {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 150px;
+        }
+
+        figure figcaption {
+            font-size: 0.9rem;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ABC University</h1>
+    <p>Welcome to ABC University - Excellence in Education</p>
+</header>
+
+<nav>
+    <a href="https://adityauniversity.in/">Home</a>
+    <a href="https://adityauniversity.in/overview">About</a>
+    <a href="#">Departments</a>
+    <a href="#">Admissions</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+    <!-- Main Content -->
+    <section>
+        <h2>About Our University</h2>
+        <p>ABC University provides high-quality education with modern facilities and expert faculty.</p>
+
+        <div class="box">Admissions Open</div>
+
+        <h3>Departments</h3>
+        <ul>
+            <li>Computer Science</li>
+            <li>Mechanical Engineering</li>
+            <li>Electrical Engineering</li>
+            <li>Business Management</li>
+        </ul>
+
+        <h3>Admission Process</h3>
+        <ol>
+            <li>Fill Online Application</li>
+            <li>Submit Required Documents</li>
+            <li>Attend Entrance Exam</li>
+            <li>Join the University</li>
+        </ol>
+
+        <h3>Campus Image</h3>
+        <figure>
+            <img src="flower.jpg" alt="University Campus">
+            <figcaption>Aditya University Campus</figcaption>
+        </figure>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 ABC University | All rights reserved</p>
+</footer>
+
+</body>
+</html>

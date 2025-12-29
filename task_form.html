@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesticides & Fertilizers Shop Form</title>
+</head>
+<body>
+    <form>
+        <h2>Pesticides & Fertilizers Shop Form</h2>
+        <label><u><b>CUSTOMER DETAILS</b></u></label><br><br>
+        <label>Full Name:</label>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Contact Number:</label>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"><br><br>
+
+        <label>Address:</label>
+        <textarea name="address" rows="3"></textarea><br><br>
+        <label><u><b>PRODUCT DETAILS</b></u></label><br><br>
+        <label>Product Type:</label>
+        <select name="product_type">
+            <option value="">Select</option>
+            <option value="pesticide">Pesticide</option>
+            <option value="fertilizer">Fertilizer</option>
+            <option value="seeds">Seeds</option>
+            <option value="tools">Tools</option>
+        </select><br><br>
+
+        <label>Product Name:</label>
+        <input type="text" name="product_name"><br><br>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity"><br><br>
+
+        <label>Preferred Brand:</label>
+        <input type="text" name="brand"><br><br>
+
+        <label>Delivery Date:</label>
+        <input type="date" name="delivery_date"><br><br>
+
+        <label>Payment Mode:</label>
+        <select name="payment_mode">
+            <option value="">Select</option>
+            <option value="cash">Cash</option>
+            <option value="card">Card</option>
+            <option value="upi">UPI</option>
+            <option value="netbanking">Net Banking</option>
+        </select><br><br>
+
+        <label>Urgent Delivery?</label>
+        <input type="checkbox" name="urgent"><br><br>
+
+        <label>Additional Notes:</label>
+        <textarea name="notes" rows="3"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesticides & Fertilizers Shop Form</title>
+</head>
+<body>
+    <form>
+        <h2>Pesticides & Fertilizers Shop Form</h2>
+
+        <table border="1">
+            <tr>
+                <th colspan="2"><u><b>CUSTOMER DETAILS</b></u></th>
+            </tr>
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname"></td>
+            </tr>
+            <tr>
+                <td>Contact Number:</td>
+                <td><input type="tel" name="phone"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><textarea name="address" rows="3"></textarea></td>
+            </tr>
+
+            <tr>
+                <th colspan="2"><u><b>PRODUCT DETAILS</b></u></th>
+            </tr>
+            <tr>
+                <td>Product Type:</td>
+                <td>
+                    <select name="product_type">
+                        <option value="">Select</option>
+                        <option value="pesticide">Pesticide</option>
+                        <option value="fertilizer">Fertilizer</option>
+                        <option value="seeds">Seeds</option>
+                        <option value="tools">Tools</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Product Name:</td>
+                <td><input type="text" name="product_name"></td>
+            </tr>
+            <tr>
+                <td>Quantity:</td>
+                <td><input type="number" name="quantity"></td>
+            </tr>
+            <tr>
+                <td>Preferred Brand:</td>
+                <td><input type="text" name="brand"></td>
+            </tr>
+            <tr>
+                <td>Delivery Date:</td>
+                <td><input type="date" name="delivery_date"></td>
+            </tr>
+            <tr>
+                <td>Payment Mode:</td>
+                <td>
+                    <select name="payment_mode">
+                        <option value="">Select</option>
+                        <option value="cash">Cash</option>
+                        <option value="card">Card</option>
+                        <option value="upi">UPI</option>
+                        <option value="netbanking">Net Banking</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Urgent Delivery?</td>
+                <td><input type="checkbox" name="urgent"></td>
+            </tr>
+            <tr>
+                <td>Additional Notes:</td>
+                <td><textarea name="notes" rows="3"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center;">
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
